@@ -1,0 +1,12 @@
+[versions]
+spring-boot = "4.2.0"
+spring-dependency-management = "1.1.7"
+aws-sdk = "2.60.1"
+
+[libraries]
+aws-sdk-bom = { module = "software.amazon.awssdk:bom", version.ref = "aws-sdk" }
+aws-dynamodb-enhanced = { module = "software.amazon.awssdk:dynamodb-enhanced" }
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }

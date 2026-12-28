@@ -8,7 +8,7 @@ Last updated: 2026-12-08
 | Topic | Decision |
 |---|---|
 | Purpose | Proof of concept to present. Optimise for a clean, explainable AWS architecture and low cost, not for HA. |
-| AWS | Personal account, EU region (exact region TBD — e.g. `eu-central-1` / `eu-west-1`). |
+| AWS | Personal account, region **`eu-central-1` (Frankfurt)**. Console access through IAM Identity Center (single-Region instance, Frankfurt). |
 | Backend | Java 21, Spring Boot (latest 4.x), Gradle (Kotlin DSL), modular monolith. Node/Express backend is removed. |
 | Database | Amazon DynamoDB, single-table design, on-demand capacity. |
 | Auth | Exactly 3 demo users (admin / fleet_manager / driver), managed by the Spring app itself: users in DynamoDB, BCrypt hashes, app-issued JWT. No Cognito. |
@@ -191,7 +191,7 @@ An AWS Budgets alert is set up first. `cdk destroy` removes everything when it i
 
 ## 10. Local prerequisites
 
-JDK 21, Docker (Desktop or Colima), AWS CLI v2, AWS CDK CLI (`npm i -g aws-cdk`), Node 20+. Gradle is used through the wrapper.
+JDK 21, a Docker-compatible engine (Rancher Desktop with the **dockerd (moby)** engine, Docker Desktop or Colima), AWS CLI v2, AWS CDK CLI (`npm i -g aws-cdk`), Node 20+. Gradle is used through the wrapper.
 
 ## 11. Working on macOS and Windows
 
@@ -202,4 +202,4 @@ The repo must build on both without changes. Rules:
 - No absolute paths in config; local settings live in `application-local.yml` and `.env.local` files with relative paths.
 - `.idea/` stays out of Git; each machine sets the JDK once in IntelliJ.
 
-Windows setup: Temurin 21 (`winget install EclipseAdoptium.Temurin.21.JDK`), Docker Desktop with the WSL 2 backend, Node 20+, AWS CLI v2, `npm i -g aws-cdk`, Git with `core.autocrlf=true`.
+Windows setup: Temurin 21 (`winget install EclipseAdoptium.Temurin.21.JDK`), Rancher Desktop or Docker Desktop with the WSL 2 backend, Node 20+, AWS CLI v2, `npm i -g aws-cdk`, Git with `core.autocrlf=true`.

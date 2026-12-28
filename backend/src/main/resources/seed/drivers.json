@@ -1,0 +1,65 @@
+[
+  {
+    "driverId": "DRV-001",
+    "firstName": "Driver",
+    "lastName": "User",
+    "licenseNumber": "DL-4810000",
+    "phone": "+1-555-0110",
+    "email": "driver.user@fleet.example",
+    "status": "Active"
+  },
+  {
+    "driverId": "DRV-002",
+    "firstName": "Emily",
+    "lastName": "Davis",
+    "licenseNumber": "DL-4810137",
+    "phone": "+1-555-0111",
+    "email": "emily.davis@fleet.example",
+    "status": "Active"
+  },
+  {
+    "driverId": "DRV-003",
+    "firstName": "Jessica",
+    "lastName": "Miller",
+    "licenseNumber": "DL-4810274",
+    "phone": "+1-555-0112",
+    "email": "jessica.miller@fleet.example",
+    "status": "Active"
+  },
+  {
+    "driverId": "DRV-004",
+    "firstName": "John",
+    "lastName": "Smith",
+    "licenseNumber": "DL-4810411",
+    "phone": "+1-555-0113",
+    "email": "john.smith@fleet.example",
+    "status": "Active"
+  },
+  {
+    "driverId": "DRV-005",
+    "firstName": "Michael",
+    "lastName": "Brown",
+    "licenseNumber": "DL-4810548",
+    "phone": "+1-555-0114",
+    "email": "michael.brown@fleet.example",
+    "status": "Active"
+  },
+  {
+    "driverId": "DRV-006",
+    "firstName": "Robert",
+    "lastName": "Johnson",
+    "licenseNumber": "DL-4810685",
+    "phone": "+1-555-0115",
+    "email": "robert.johnson@fleet.example",
+    "status": "Active"
+  },
+  {
+    "driverId": "DRV-007",
+    "firstName": "Sarah",
+    "lastName": "Lee",
+    "licenseNumber": "DL-4810822",
+    "phone": "+1-555-0116",
+    "email": "sarah.lee@fleet.example",
+    "status": "Active"
+  }
+]
