@@ -1,0 +1,8 @@
+# Local development: DynamoDB Local from docker-compose.yml.
+fleet:
+  dynamodb:
+    endpoint: http://localhost:8000
+    region: eu-central-1
+    create-table: true
+  seed:
+    enabled: true

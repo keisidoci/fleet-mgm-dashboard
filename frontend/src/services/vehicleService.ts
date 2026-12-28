@@ -1,106 +1,59 @@
 import axios, { AxiosError } from "axios";
 import { apiClient } from "./apiClient";
 import type { Vehicle } from "../types";
-import { mockFleetData } from "../../../backend/src/store/mockFleetData";
 
-// In-memory store for vehicles created when API is unavailable
-let inMemoryVehicles: Vehicle[] = [];
+/** Error body returned by the API (RFC 7807 problem detail). */
+interface ApiProblem {
+  title?: string;
+  detail?: string;
+  errors?: Record<string, string>;
+}
 
-// Load in-memory vehicles from localStorage on initialization
-const loadInMemoryVehicles = (): Vehicle[] => {
-  try {
-    const stored = localStorage.getItem("fleet_in_memory_vehicles");
-    if (stored) {
-      return JSON.parse(stored);
+const toError = (error: unknown, fallback: string): Error => {
+  if (axios.isAxiosError(error)) {
+    const problem = (error as AxiosError<ApiProblem>).response?.data;
+    if (problem?.errors) {
+      const fields = Object.entries(problem.errors)
+        .map(([field, message]) => `${field} ${message}`)
+        .join(", ");
+      return new Error(`${problem.detail ?? fallback}: ${fields}`);
     }
-  } catch (error) {
-    console.error("Failed to load in-memory vehicles:", error);
+    if (problem?.detail) {
+      return new Error(problem.detail);
+    }
   }
-  return [];
+  return new Error(fallback);
 };
-
-// Save in-memory vehicles to localStorage
-const saveInMemoryVehicles = (vehicles: Vehicle[]): void => {
-  try {
-    localStorage.setItem("fleet_in_memory_vehicles", JSON.stringify(vehicles));
-  } catch (error) {
-    console.error("Failed to save in-memory vehicles:", error);
-  }
-};
-
-// Initialize in-memory vehicles from localStorage
-inMemoryVehicles = loadInMemoryVehicles();
 
 export const getAllVehicles = async (): Promise<Vehicle[]> => {
-  try {
-    const response = await apiClient.get<Vehicle[]>("/vehicles");
-    const apiVehicles = response.data;
-    const inMemoryIds = new Set(inMemoryVehicles.map((v) => v.vehicleId));
-    const apiOnlyVehicles = apiVehicles.filter(
-      (v) => !inMemoryIds.has(v.vehicleId)
-    );
-    return [...apiOnlyVehicles, ...inMemoryVehicles];
-  } catch (error) {
-    console.error("Failed to fetch vehicles from API, using mock data:", error);
-    const mockIds = new Set(mockFleetData.map((v) => v.vehicleId));
-    const inMemoryOnly = inMemoryVehicles.filter(
-      (v) => !mockIds.has(v.vehicleId)
-    );
-    return [...mockFleetData, ...inMemoryOnly];
-  }
+  const response = await apiClient.get<Vehicle[]>("/vehicles");
+  return response.data;
 };
 
 export const getVehicleById = async (
   vehicleId: string
 ): Promise<Vehicle | undefined> => {
   try {
-    const allVehicles = await getAllVehicles();
-    return allVehicles.find((vehicle) => vehicle.vehicleId === vehicleId);
+    const response = await apiClient.get<Vehicle>(`/vehicles/${vehicleId}`);
+    return response.data;
   } catch (error) {
-    console.error("Failed to fetch vehicle from API:", error);
-    return mockFleetData.find((vehicle) => vehicle.vehicleId === vehicleId);
+    if (axios.isAxiosError(error) && error.response?.status === 404) {
+      return undefined;
+    }
+    throw toError(error, "Failed to load vehicle. Please try again.");
   }
 };
 
 export const createVehicle = async (vehicleData: Vehicle): Promise<Vehicle> => {
-  const { vehicleId, ...restData } = vehicleData;
-  const payload =
-    vehicleId && vehicleId !== ""
-      ? vehicleData
-      : (restData as Omit<Vehicle, "vehicleId"> &
-          Partial<Pick<Vehicle, "vehicleId">>);
-
   try {
-    const response = await apiClient.post<Vehicle>("/vehicles", payload);
-    const createdVehicle = response.data;
-
-    inMemoryVehicles = inMemoryVehicles.filter(
-      (v) => v.vehicleId !== createdVehicle.vehicleId
-    );
-    saveInMemoryVehicles(inMemoryVehicles);
-
-    return createdVehicle;
+    const response = await apiClient.post<Vehicle>("/vehicles", vehicleData);
+    return response.data;
   } catch (error) {
-    if (axios.isAxiosError(error)) {
-      const axiosError = error as AxiosError<{ message: string }>;
-      if (axiosError.response?.status === 400) {
-        throw new Error(
-          axiosError.response?.data?.message ||
-            "Validation error: Please check your input and try again."
-        );
-      }
-      if (axiosError.response?.status) {
-        throw new Error(
-          axiosError.response?.data?.message ||
-            "Failed to create vehicle. Please try again."
-        );
-      }
-    }
-    // If it's not an Axios error or has no response, throw generic error
-    throw new Error("Failed to create vehicle. Please try again.");
+    throw toError(error, "Failed to create vehicle. Please try again.");
   }
 };
 
+/** Not available yet: the update endpoint arrives in Phase 2. */
 export const updateVehicle = async (
   vehicleId: string,
   vehicleData: Partial<Vehicle>
@@ -112,19 +65,9 @@ export const updateVehicle = async (
     );
     return response.data;
   } catch (error) {
-    if (axios.isAxiosError(error)) {
-      const axiosError = error as AxiosError<{ message: string }>;
-      if (axiosError.response?.status === 404) {
-        throw new Error("Vehicle not found");
-      }
-      throw new Error(
-        axiosError.response?.data?.message ||
-          "Failed to update vehicle. Please try again."
-      );
+    if (axios.isAxiosError(error) && error.response?.status === 404) {
+      throw new Error("Vehicle not found");
     }
-    if (error instanceof Error) {
-      throw error;
-    }
-    throw new Error("An unexpected error occurred while updating the vehicle.");
+    throw toError(error, "Failed to update vehicle. Please try again.");
   }
 };

@@ -40,3 +40,13 @@ coverage/
 *.local
 .cache
 
+
+# Gradle / Java
+.gradle/
+.kotlin/
+out/
+*.iml
+
+
+# Docs
+docs
