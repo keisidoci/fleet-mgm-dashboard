@@ -8,4 +8,10 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  server: {
+    // Same-origin API calls in development, like CloudFront does in AWS.
+    proxy: {
+      '/api': 'http://localhost:8080',
+    },
+  },
 })

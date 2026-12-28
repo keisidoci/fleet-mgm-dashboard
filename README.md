@@ -1,6 +1,6 @@
 # Fleet Management Dashboard
 
-Web application for managing automotive fleets, including vehicles, drivers, maintenance schedules, and assignments. Built with React, TypeScript, and Express.js.
+Web application for managing automotive fleets, including vehicles, drivers, maintenance schedules, and assignments. Built with React and TypeScript on the frontend and Java 21 / Spring Boot with DynamoDB on the backend, targeting AWS (see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)).
 
 ## 📋 Table of Contents
 
@@ -26,7 +26,7 @@ The Fleet Management Dashboard is a centralized system designed for automotive c
 - **Authentication & Role-Based Access Control (RBAC)**: Three user roles (Admin, Fleet Manager, Driver) with different permission levels
 - **Vehicle Management**:Create and Read operations for vehicles.
 - **Dashboard**: Real-time metrics, charts and graphs for fleet analytics
-- **Backend API Integration**: RESTful API for vehicle data persistence
+- **Backend API Integration**: Spring Boot REST API backed by DynamoDB (vehicles today, the rest in progress)
 - **Responsive Design**: Mobile-friendly interface using Tailwind CSS
 
 ---
@@ -35,58 +35,57 @@ The Fleet Management Dashboard is a centralized system designed for automotive c
 
 ### Prerequisites
 
-- Node.js (v16 or higher)
-- npm
+- JDK 21 (e.g. Eclipse Temurin)
+- Node.js 20+ and npm
+- A Docker-compatible engine (Rancher Desktop with the dockerd engine, Docker Desktop or Colima)
 - Git
 
-### Installation
-
-1. **Clone the repository**
-
-   ```bash
-   git clone <repository-url>
-   cd fleet-mgm-dashboard
-   ```
-
-2. **Install Frontend Dependencies**
-
-   ```bash
-   cd frontend
-   npm install
-   ```
-
-3. **Install Backend Dependencies**
-   ```bash
-   cd ../backend
-   npm install
-   ```
+Gradle is not required: the repository ships the Gradle wrapper (`gradlew` / `gradlew.bat`).
 
 ### Running the Application
 
-1. **Start the Backend Server**
+1. **Start DynamoDB Local** (from the repository root)
 
    ```bash
-   cd backend
-   npm run dev
+   docker compose up -d
    ```
 
-   The backend will run on `http://localhost:3001`
+   DynamoDB Local listens on `http://localhost:8000`; a table browser runs on `http://localhost:8001`.
+   Data is in memory and resets when the container restarts.
 
-2. **Start the Frontend Development Server** (in a new terminal)
+2. **Start the backend** (new terminal, repository root)
+
+   ```bash
+   ./gradlew :backend:bootRun
+   ```
+
+   On Windows use `gradlew.bat :backend:bootRun`. The API runs on `http://localhost:8080/api/v1`.
+   On first start it creates the `fleet` table and seeds 300 vehicles, 7 drivers, assignments, maintenance and fuel records.
+
+3. **Start the frontend** (new terminal)
 
    ```bash
    cd frontend
+   npm install
    npm run dev
    ```
 
-   The frontend will run on `http://localhost:5173` (or the next available port)
+   The frontend runs on `http://localhost:5173` and proxies `/api` to the backend.
 
-3. **Access the Application**
+4. **Access the Application**
    - Open your browser and navigate to `http://localhost:5173`
    - Use the following demo credentials:
      - **Admin**: `admin` / `admin123`
      - **Fleet Manager**: `manager` / `manager123`
      - **Driver**: `driver` / `driver123`
+
+### Running the tests
+
+```bash
+./gradlew build
+```
+
+Backend integration tests start DynamoDB Local in a container (Testcontainers), so the container engine must be running.
 
 ---
 
@@ -94,17 +93,18 @@ The Fleet Management Dashboard is a centralized system designed for automotive c
 
 ```
 fleet-mgm-dashboard/
-├── backend/                # Express.js API server
-│   ├── src/
-│   │   ├── routes/         # API route handlers
-│   │   │   └── vehicles.ts # Vehicle endpoints
-│   │   ├── store/          # In-memory data stores
-│   │   │   ├── vehicleStore.ts
-│   │   │   └── mockFleetData.ts
-│   │   ├── types/          # TypeScript type definitions
-│   │   └── server.ts       # Express server setup
-│   ├── package.json
-│   └── tsconfig.json
+├── backend/                # Spring Boot API (Java 21, Gradle)
+│   ├── src/main/java/com/fleet/
+│   │   ├── common/         # DynamoDB setup, error handling, validation
+│   │   ├── vehicle/        # Vehicle API (controller, service, repository)
+│   │   ├── driver/ assignment/ maintenance/ fuel/   # Table items (APIs in Phase 2)
+│   │   └── seed/           # Loads the demo fleet into an empty table
+│   ├── src/main/resources/seed/   # Demo data (JSON)
+│   └── build.gradle.kts
+│
+├── docs/ARCHITECTURE.md    # Target AWS architecture and delivery phases
+├── docker-compose.yml      # DynamoDB Local for development
+├── settings.gradle.kts     # Gradle build (backend now; lambdas and infra later)
 │
 ├── frontend/                # React application
 │   ├── src/
@@ -176,14 +176,14 @@ fleet-mgm-dashboard/
 
 ### Trade-offs Considered
 
-1. **In-Memory Storage vs Database**
+1. **DynamoDB single-table design**
 
-   - **Chosen**: In-memory storage for simplicity and speed of development
-   - **Trade-off**: Data is lost on server restart. Implementet for testing/demo purposes.
+   - **Chosen**: one table with overloaded keys and two GSIs (see docs/ARCHITECTURE.md §3)
+   - **Trade-off**: queries must be planned up front; in return invariants such as unique VINs are enforced by DynamoDB transactions
 
-2. **Mock Data vs Full Backend**
-   - **Chosen**: Hybrid approach - backend for vehicles, mock data for maintenance/drivers
-   - **Trade-off**: Some features use mock data while others use real API calls
+2. **Migration in phases**
+   - **Chosen**: vehicles are served by the Spring Boot API; drivers, maintenance, fuel and assignments still use frontend mock data until Phase 2
+   - **Trade-off**: for now some screens read the API and others read mock data
 
 ### Libraries Added and Why
 
@@ -261,15 +261,14 @@ fleet-mgm-dashboard/
 
 ### Backend Integration (Partial)
 
-- ✅ Express.js server with TypeScript
-- ✅ GET `/api/vehicles` - Read all vehicles
-- ✅ POST `/api/vehicles` - Create new vehicle
-- ✅ Health check endpoint
-- ✅ CORS enabled
-- ✅ Error handling middleware
-- ✅ In-memory data storage
-- ⚠️ Data is static and stored in the project
-- ⚠️ Data persists only during server session
+- ✅ Spring Boot 4 (Java 21) REST API on DynamoDB
+- ✅ GET `/api/v1/vehicles` - list vehicles
+- ✅ GET `/api/v1/vehicles/{id}` - one vehicle (404 problem response if missing)
+- ✅ POST `/api/v1/vehicles` - create vehicle with validation; duplicate VIN → 409 (enforced by a DynamoDB transaction)
+- ✅ RFC 7807 error responses with per-field validation messages
+- ✅ Health endpoint (`/actuator/health`)
+- ✅ Integration tests against DynamoDB Local (Testcontainers)
+- ⚠️ Drivers, assignments, maintenance and fuel endpoints come in Phase 2
 
 ### Technical Implementation
 
@@ -308,16 +307,14 @@ fleet-mgm-dashboard/
 
 ### Known Issues
 
-1. **Data Persistence**
+1. **Local data**
 
-   - Backend uses in-memory storage - data is lost on server restart
-   - New vehicles created via API are not persisted to JSON file
+   - DynamoDB Local runs in memory: data resets when the container restarts (the backend re-seeds it)
 
 2. **Backend API Limitations**
 
-   - Only GET all vehicles and POST create vehicle endpoints implemented
-   - No PUT (update) or DELETE endpoints
-   - No GET by ID endpoint (fetches all and filters client-side)
+   - Vehicles support list, get and create only
+   - No PUT (update) or DELETE endpoints yet
 
 3. **Mock Data Dependencies**
    - Maintenance records use mock data (not from API)
@@ -333,14 +330,12 @@ fleet-mgm-dashboard/
 
    - Add PUT endpoint for updating vehicles
    - Add DELETE endpoint for removing vehicles
-   - Add GET by ID endpoint
    - Implement maintenance record endpoints
    - Implement driver management endpoints
 
-2. **Data Persistence**
+2. **AWS deployment**
 
-   - Add database integration (PostgreSQL or MongoDB)
-   - Add data migration scripts
+   - CDK (Java) stacks, GitHub Actions deploys, Lambdas — see docs/ARCHITECTURE.md
 
 3. **Driver Management**
 
@@ -415,13 +410,14 @@ fleet-mgm-dashboard/
 
 ### Backend
 
-| Technology     | Version | Purpose                       |
-| -------------- | ------- | ----------------------------- |
-| **Express.js** | ^4.18.2 | Web framework                 |
-| **TypeScript** | ^5.3.3  | Type safety                   |
-| **CORS**       | ^2.8.5  | Cross-origin resource sharing |
-| **ts-node**    | ^10.9.2 | TypeScript execution          |
-| **nodemon**    | ^3.0.2  | Development auto-reload       |
+| Technology                     | Version | Purpose                              |
+| ------------------------------ | ------- | ------------------------------------ |
+| **Java**                       | 21      | Language                             |
+| **Spring Boot**                | 4.2.0   | Web framework, validation, actuator  |
+| **AWS SDK for Java v2**        | 2.60.1  | DynamoDB (Enhanced Client)           |
+| **Gradle**                     | 9.9.3   | Build (via wrapper)                  |
+| **DynamoDB Local**             | latest  | Local database (Docker)              |
+| **Testcontainers / JUnit**     | 2 / 6   | Integration tests                    |
 
 ### Development Tools
 

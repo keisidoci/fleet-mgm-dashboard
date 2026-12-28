@@ -1,0 +1,2058 @@
+[
+  {
+    "assignmentId": "ASG-001",
+    "vehicleId": "VEH-001",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2023-01-15",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-002",
+    "vehicleId": "VEH-001",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2022-06-01",
+    "endDate": "2023-01-14"
+  },
+  {
+    "assignmentId": "ASG-003",
+    "vehicleId": "VEH-004",
+    "driverId": "DRV-001",
+    "driverName": "Driver User",
+    "startDate": "2024-01-10",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-004",
+    "vehicleId": "VEH-005",
+    "driverId": "DRV-001",
+    "driverName": "Driver User",
+    "startDate": "2024-02-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-005",
+    "vehicleId": "VEH-006",
+    "driverId": "DRV-001",
+    "driverName": "Driver User",
+    "startDate": "2024-03-15",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-006",
+    "vehicleId": "VEH-007",
+    "driverId": "DRV-001",
+    "driverName": "Driver User",
+    "startDate": "2024-04-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-007",
+    "vehicleId": "VEH-008",
+    "driverId": "DRV-001",
+    "driverName": "Driver User",
+    "startDate": "2024-05-10",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-008",
+    "vehicleId": "VEH-008",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2023-11-01",
+    "endDate": "2024-05-09"
+  },
+  {
+    "assignmentId": "ASG-009",
+    "vehicleId": "VEH-003",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-010",
+    "vehicleId": "VEH-009",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-011",
+    "vehicleId": "VEH-010",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-012",
+    "vehicleId": "VEH-011",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-013",
+    "vehicleId": "VEH-012",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-014",
+    "vehicleId": "VEH-013",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-015",
+    "vehicleId": "VEH-014",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-016",
+    "vehicleId": "VEH-015",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-017",
+    "vehicleId": "VEH-016",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-018",
+    "vehicleId": "VEH-017",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-019",
+    "vehicleId": "VEH-018",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-020",
+    "vehicleId": "VEH-020",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-021",
+    "vehicleId": "VEH-021",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-022",
+    "vehicleId": "VEH-022",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-023",
+    "vehicleId": "VEH-023",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-024",
+    "vehicleId": "VEH-024",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-025",
+    "vehicleId": "VEH-025",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-026",
+    "vehicleId": "VEH-026",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-027",
+    "vehicleId": "VEH-027",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-028",
+    "vehicleId": "VEH-028",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-029",
+    "vehicleId": "VEH-029",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-030",
+    "vehicleId": "VEH-030",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-031",
+    "vehicleId": "VEH-031",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-032",
+    "vehicleId": "VEH-032",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-033",
+    "vehicleId": "VEH-033",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-034",
+    "vehicleId": "VEH-034",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-035",
+    "vehicleId": "VEH-035",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-036",
+    "vehicleId": "VEH-036",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-037",
+    "vehicleId": "VEH-037",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-038",
+    "vehicleId": "VEH-038",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-039",
+    "vehicleId": "VEH-039",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-040",
+    "vehicleId": "VEH-040",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-041",
+    "vehicleId": "VEH-043",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-042",
+    "vehicleId": "VEH-044",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-043",
+    "vehicleId": "VEH-045",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-044",
+    "vehicleId": "VEH-046",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-045",
+    "vehicleId": "VEH-047",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-046",
+    "vehicleId": "VEH-048",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-047",
+    "vehicleId": "VEH-049",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-048",
+    "vehicleId": "VEH-050",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-049",
+    "vehicleId": "VEH-051",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-050",
+    "vehicleId": "VEH-052",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-051",
+    "vehicleId": "VEH-053",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-052",
+    "vehicleId": "VEH-055",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-053",
+    "vehicleId": "VEH-056",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-054",
+    "vehicleId": "VEH-057",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-055",
+    "vehicleId": "VEH-058",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-056",
+    "vehicleId": "VEH-059",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-057",
+    "vehicleId": "VEH-060",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-058",
+    "vehicleId": "VEH-061",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-059",
+    "vehicleId": "VEH-062",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-060",
+    "vehicleId": "VEH-063",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-061",
+    "vehicleId": "VEH-064",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-062",
+    "vehicleId": "VEH-065",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-063",
+    "vehicleId": "VEH-066",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-064",
+    "vehicleId": "VEH-067",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-065",
+    "vehicleId": "VEH-068",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-066",
+    "vehicleId": "VEH-069",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-067",
+    "vehicleId": "VEH-070",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-068",
+    "vehicleId": "VEH-071",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-069",
+    "vehicleId": "VEH-072",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-070",
+    "vehicleId": "VEH-073",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-071",
+    "vehicleId": "VEH-074",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-072",
+    "vehicleId": "VEH-075",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-073",
+    "vehicleId": "VEH-076",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-074",
+    "vehicleId": "VEH-077",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-075",
+    "vehicleId": "VEH-078",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-076",
+    "vehicleId": "VEH-080",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-077",
+    "vehicleId": "VEH-081",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-078",
+    "vehicleId": "VEH-082",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-079",
+    "vehicleId": "VEH-083",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-080",
+    "vehicleId": "VEH-084",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-081",
+    "vehicleId": "VEH-085",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-082",
+    "vehicleId": "VEH-086",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-083",
+    "vehicleId": "VEH-088",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-084",
+    "vehicleId": "VEH-089",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-085",
+    "vehicleId": "VEH-091",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-086",
+    "vehicleId": "VEH-092",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-087",
+    "vehicleId": "VEH-094",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-088",
+    "vehicleId": "VEH-095",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-089",
+    "vehicleId": "VEH-096",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-090",
+    "vehicleId": "VEH-098",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-091",
+    "vehicleId": "VEH-099",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-092",
+    "vehicleId": "VEH-100",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-093",
+    "vehicleId": "VEH-101",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-094",
+    "vehicleId": "VEH-102",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-095",
+    "vehicleId": "VEH-103",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-096",
+    "vehicleId": "VEH-104",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-097",
+    "vehicleId": "VEH-105",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-098",
+    "vehicleId": "VEH-106",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-099",
+    "vehicleId": "VEH-107",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-100",
+    "vehicleId": "VEH-109",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-101",
+    "vehicleId": "VEH-110",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-102",
+    "vehicleId": "VEH-111",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-103",
+    "vehicleId": "VEH-112",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-104",
+    "vehicleId": "VEH-113",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-105",
+    "vehicleId": "VEH-114",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-106",
+    "vehicleId": "VEH-115",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-107",
+    "vehicleId": "VEH-116",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-108",
+    "vehicleId": "VEH-117",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-109",
+    "vehicleId": "VEH-118",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-110",
+    "vehicleId": "VEH-119",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-111",
+    "vehicleId": "VEH-120",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-112",
+    "vehicleId": "VEH-121",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-113",
+    "vehicleId": "VEH-122",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-114",
+    "vehicleId": "VEH-123",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-115",
+    "vehicleId": "VEH-124",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-116",
+    "vehicleId": "VEH-126",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-117",
+    "vehicleId": "VEH-127",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-118",
+    "vehicleId": "VEH-128",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-119",
+    "vehicleId": "VEH-129",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-120",
+    "vehicleId": "VEH-130",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-121",
+    "vehicleId": "VEH-131",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-122",
+    "vehicleId": "VEH-132",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-123",
+    "vehicleId": "VEH-133",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-124",
+    "vehicleId": "VEH-134",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-125",
+    "vehicleId": "VEH-135",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-126",
+    "vehicleId": "VEH-136",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-127",
+    "vehicleId": "VEH-137",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-128",
+    "vehicleId": "VEH-138",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-129",
+    "vehicleId": "VEH-139",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-130",
+    "vehicleId": "VEH-140",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-131",
+    "vehicleId": "VEH-141",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-132",
+    "vehicleId": "VEH-143",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-133",
+    "vehicleId": "VEH-144",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-134",
+    "vehicleId": "VEH-145",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-135",
+    "vehicleId": "VEH-146",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-136",
+    "vehicleId": "VEH-147",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-137",
+    "vehicleId": "VEH-148",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-138",
+    "vehicleId": "VEH-149",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-139",
+    "vehicleId": "VEH-150",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-140",
+    "vehicleId": "VEH-152",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-141",
+    "vehicleId": "VEH-154",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-142",
+    "vehicleId": "VEH-157",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-143",
+    "vehicleId": "VEH-159",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-144",
+    "vehicleId": "VEH-160",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-145",
+    "vehicleId": "VEH-162",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-146",
+    "vehicleId": "VEH-164",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-147",
+    "vehicleId": "VEH-165",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-148",
+    "vehicleId": "VEH-166",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-149",
+    "vehicleId": "VEH-167",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-150",
+    "vehicleId": "VEH-169",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-151",
+    "vehicleId": "VEH-170",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-152",
+    "vehicleId": "VEH-171",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-153",
+    "vehicleId": "VEH-172",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-154",
+    "vehicleId": "VEH-174",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-155",
+    "vehicleId": "VEH-175",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-156",
+    "vehicleId": "VEH-177",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-157",
+    "vehicleId": "VEH-178",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-158",
+    "vehicleId": "VEH-179",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-159",
+    "vehicleId": "VEH-180",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-160",
+    "vehicleId": "VEH-181",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-161",
+    "vehicleId": "VEH-183",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-162",
+    "vehicleId": "VEH-184",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-163",
+    "vehicleId": "VEH-185",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-164",
+    "vehicleId": "VEH-186",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-165",
+    "vehicleId": "VEH-187",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-166",
+    "vehicleId": "VEH-189",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-167",
+    "vehicleId": "VEH-190",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-168",
+    "vehicleId": "VEH-191",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-169",
+    "vehicleId": "VEH-192",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-170",
+    "vehicleId": "VEH-193",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-171",
+    "vehicleId": "VEH-194",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-172",
+    "vehicleId": "VEH-195",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-173",
+    "vehicleId": "VEH-196",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-174",
+    "vehicleId": "VEH-197",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-175",
+    "vehicleId": "VEH-198",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-176",
+    "vehicleId": "VEH-199",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-177",
+    "vehicleId": "VEH-200",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-178",
+    "vehicleId": "VEH-201",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-179",
+    "vehicleId": "VEH-202",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-180",
+    "vehicleId": "VEH-203",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-181",
+    "vehicleId": "VEH-204",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-182",
+    "vehicleId": "VEH-205",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-183",
+    "vehicleId": "VEH-206",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-184",
+    "vehicleId": "VEH-207",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-185",
+    "vehicleId": "VEH-208",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-186",
+    "vehicleId": "VEH-209",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-187",
+    "vehicleId": "VEH-210",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-188",
+    "vehicleId": "VEH-211",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-189",
+    "vehicleId": "VEH-212",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-190",
+    "vehicleId": "VEH-213",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-191",
+    "vehicleId": "VEH-214",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-192",
+    "vehicleId": "VEH-215",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-193",
+    "vehicleId": "VEH-217",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-194",
+    "vehicleId": "VEH-218",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-195",
+    "vehicleId": "VEH-219",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-196",
+    "vehicleId": "VEH-220",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-197",
+    "vehicleId": "VEH-221",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-198",
+    "vehicleId": "VEH-222",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-199",
+    "vehicleId": "VEH-223",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-200",
+    "vehicleId": "VEH-224",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-201",
+    "vehicleId": "VEH-225",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-202",
+    "vehicleId": "VEH-226",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-203",
+    "vehicleId": "VEH-227",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-204",
+    "vehicleId": "VEH-231",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-205",
+    "vehicleId": "VEH-233",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-206",
+    "vehicleId": "VEH-234",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-207",
+    "vehicleId": "VEH-235",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-208",
+    "vehicleId": "VEH-237",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-209",
+    "vehicleId": "VEH-238",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-210",
+    "vehicleId": "VEH-239",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-211",
+    "vehicleId": "VEH-240",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-212",
+    "vehicleId": "VEH-241",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-213",
+    "vehicleId": "VEH-242",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-214",
+    "vehicleId": "VEH-243",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-215",
+    "vehicleId": "VEH-244",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-216",
+    "vehicleId": "VEH-246",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-217",
+    "vehicleId": "VEH-247",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-218",
+    "vehicleId": "VEH-248",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-219",
+    "vehicleId": "VEH-250",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-220",
+    "vehicleId": "VEH-251",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-221",
+    "vehicleId": "VEH-252",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-222",
+    "vehicleId": "VEH-253",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-223",
+    "vehicleId": "VEH-254",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-224",
+    "vehicleId": "VEH-256",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-225",
+    "vehicleId": "VEH-257",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-226",
+    "vehicleId": "VEH-258",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-227",
+    "vehicleId": "VEH-259",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-228",
+    "vehicleId": "VEH-261",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-229",
+    "vehicleId": "VEH-263",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-230",
+    "vehicleId": "VEH-264",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-231",
+    "vehicleId": "VEH-265",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-232",
+    "vehicleId": "VEH-267",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-233",
+    "vehicleId": "VEH-268",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-234",
+    "vehicleId": "VEH-269",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-235",
+    "vehicleId": "VEH-270",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-236",
+    "vehicleId": "VEH-271",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-237",
+    "vehicleId": "VEH-272",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-238",
+    "vehicleId": "VEH-273",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-239",
+    "vehicleId": "VEH-274",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-240",
+    "vehicleId": "VEH-275",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-241",
+    "vehicleId": "VEH-277",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-242",
+    "vehicleId": "VEH-279",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-243",
+    "vehicleId": "VEH-281",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-244",
+    "vehicleId": "VEH-282",
+    "driverId": "DRV-007",
+    "driverName": "Sarah Lee",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-245",
+    "vehicleId": "VEH-283",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-246",
+    "vehicleId": "VEH-285",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-247",
+    "vehicleId": "VEH-286",
+    "driverId": "DRV-006",
+    "driverName": "Robert Johnson",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-248",
+    "vehicleId": "VEH-288",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-249",
+    "vehicleId": "VEH-290",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-250",
+    "vehicleId": "VEH-291",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-251",
+    "vehicleId": "VEH-294",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-252",
+    "vehicleId": "VEH-295",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-253",
+    "vehicleId": "VEH-296",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-254",
+    "vehicleId": "VEH-297",
+    "driverId": "DRV-005",
+    "driverName": "Michael Brown",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-255",
+    "vehicleId": "VEH-298",
+    "driverId": "DRV-002",
+    "driverName": "Emily Davis",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-256",
+    "vehicleId": "VEH-299",
+    "driverId": "DRV-004",
+    "driverName": "John Smith",
+    "startDate": "2024-01-01",
+    "endDate": null
+  },
+  {
+    "assignmentId": "ASG-257",
+    "vehicleId": "VEH-300",
+    "driverId": "DRV-003",
+    "driverName": "Jessica Miller",
+    "startDate": "2024-01-01",
+    "endDate": null
+  }
+]

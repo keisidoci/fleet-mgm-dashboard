@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: fleet-api
+  jackson:
+    # Leave unset optional fields out of responses, as the frontend types expect.
+    default-property-inclusion: non_null
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+
+server:
+  port: 8080
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+fleet:
+  dynamodb:
+    table-name: fleet
+    # region and endpoint: unset on AWS (the SDK reads AWS_REGION); set for DynamoDB Local
+    create-table: false
+  seed:
+    enabled: false

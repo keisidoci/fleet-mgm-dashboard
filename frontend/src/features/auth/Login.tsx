@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 import { useAppDispatch } from "../../app/hooks";
 import { login } from "../../app/slices/authSlice";
 import { useIsAuthenticated } from "../../hooks/usePermissions";
@@ -10,15 +10,11 @@ export const Login = () => {
   const [error, setError] = useState("");
   const dispatch = useAppDispatch();
   const navigate = useNavigate();
-  const location = useLocation();
   const isAuthenticated = useIsAuthenticated();
 
   if (isAuthenticated) {
-    navigate("/dashboard", { replace: true });
-    return null;
+    return <Navigate to="/dashboard" replace />;
   }
-
-  // const from = (location.state as any)?.from?.pathname || "/dashboard";
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -27,8 +23,8 @@ export const Login = () => {
     try {
       await dispatch(login({ username, password })).unwrap();
       navigate("/dashboard", { replace: true });
-    } catch (err: any) {
-      setError(err || "Invalid username or password");
+    } catch (err: unknown) {
+      setError(typeof err === "string" ? err : "Invalid username or password");
     }
   };
 
