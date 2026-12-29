@@ -1,3 +1,3 @@
 rootProject.name = "fleet-mgm-dashboard"
 
-include("backend")
+include("backend", "infra")

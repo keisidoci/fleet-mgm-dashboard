@@ -87,6 +87,19 @@ Gradle is not required: the repository ships the Gradle wrapper (`gradlew` / `gr
 
 Backend integration tests start DynamoDB Local in a container (Testcontainers), so the container engine must be running.
 
+### Deploying to AWS
+
+Infrastructure is AWS CDK in Java (`infra/`); see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) §7–8.
+Normally a push to `main` deploys everything. To deploy from a laptop (AWS CLI profile `fleet`, signed in with `aws sso login --profile fleet`):
+
+```bash
+npx aws-cdk@2.1152.0 diff --profile fleet
+npx aws-cdk@2.1152.0 deploy --all --profile fleet
+```
+
+The CDK app builds the backend jar and the frontend itself; the container engine must be running for the image build.
+The app URL is the `AppUrl` output of `Fleet-Web`. `cdk destroy --all --profile fleet` removes everything.
+
 ---
 
 ## 📁 Project Structure

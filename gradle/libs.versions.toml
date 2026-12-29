@@ -2,10 +2,18 @@
 spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
 aws-sdk = "2.60.1"
+aws-cdk = "2.280.0"
+constructs = "10.8.1"
+junit = "6.1.3"
+assertj = "3.27.7"
 
 [libraries]
 aws-sdk-bom = { module = "software.amazon.awssdk:bom", version.ref = "aws-sdk" }
 aws-dynamodb-enhanced = { module = "software.amazon.awssdk:dynamodb-enhanced" }
+aws-cdk-lib = { module = "software.amazon.awscdk:aws-cdk-lib", version.ref = "aws-cdk" }
+constructs = { module = "software.constructs:constructs", version.ref = "constructs" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+assertj-core = { module = "org.assertj:assertj-core", version.ref = "assertj" }
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
