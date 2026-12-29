@@ -1,0 +1,7 @@
+# Running on ECS Fargate. Table name, seed flag and origin secret come from the task's environment
+# (FLEET_DYNAMODB_TABLE_NAME, FLEET_SEED_ENABLED, FLEET_SECURITY_ORIGIN_SECRET); region and
+# credentials from the task role.
+logging:
+  structured:
+    format:
+      console: ecs

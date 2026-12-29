@@ -1,0 +1,4 @@
+# Only the Dockerfile and the boot jar go into the image build context.
+*
+!Dockerfile
+!build/libs/app.jar

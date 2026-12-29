@@ -1,0 +1,11 @@
+{
+  "app": "node infra/cdk-app.mjs",
+  "watch": {
+    "include": []
+  },
+  "context": {
+    "githubRepository": "keisidoci/fleet-mgm-dashboard",
+    "capacity": "FARGATE_SPOT",
+    "@aws-cdk/core:defaultCrossStackReferences": "strong"
+  }
+}

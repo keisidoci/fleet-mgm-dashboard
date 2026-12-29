@@ -29,6 +29,15 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
+// One executable jar with a fixed name: the Dockerfile copies build/libs/app.jar.
+tasks.named<org.springframework.boot.gradle.tasks.bundling.BootJar>("bootJar") {
+    archiveFileName = "app.jar"
+}
+
+tasks.named<Jar>("jar") {
+    enabled = false
+}
+
 tasks.named<org.springframework.boot.gradle.tasks.run.BootRun>("bootRun") {
     // Local development always runs against DynamoDB Local (see docker-compose.yml).
     systemProperty("spring.profiles.active", "local")
