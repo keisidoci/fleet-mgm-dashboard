@@ -51,10 +51,9 @@ jobs:
 
       # The CDK app (infra/cdk-app.mjs) builds the backend jar and the frontend before synthesizing.
       - name: cdk deploy
-        run: npx --yes aws-cdk@${CDK_CLI_VERSION} deploy --all --require-approval never --progress events
+        run: npx --yes aws-cdk@${CDK_CLI_VERSION} deploy --all --require-approval never --progress events --outputs-file cdk-outputs.json
 
+      # Read from the outputs file: the deploy role may only assume the CDK roles, not call CloudFormation itself.
       - name: App URL
         run: |
-          url=$(aws cloudformation describe-stacks --stack-name Fleet-Web \
-            --query "Stacks[0].Outputs[?OutputKey=='AppUrl'].OutputValue" --output text)
-          echo "Deployed: $url" >> "$GITHUB_STEP_SUMMARY"
+          echo "Deployed: $(jq -r '."Fleet-Web".AppUrl' cdk-outputs.json)" >> "$GITHUB_STEP_SUMMARY"
