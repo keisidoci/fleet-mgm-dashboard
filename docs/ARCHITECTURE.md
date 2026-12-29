@@ -152,30 +152,36 @@ settings.gradle.kts       one Gradle build: backend, lambdas, infra
 
 ## 7. Infrastructure (CDK, Java)
 
-One CDK app, one environment, stacks named `Fleet-<Stack>`:
+One CDK app (`infra/`, entry point `FleetInfraApp`), one environment (eu-central-1), stacks named `Fleet-<Stack>`:
 
 | Stack | Contents |
 |---|---|
-| Network | VPC (2 AZ, public subnets, no NAT), gateway endpoints for DynamoDB and S3 |
-| Data | DynamoDB table + GSIs, PITR, Streams; Secrets Manager secret with a generated JWT signing key |
-| Api | ECR repo, ECS cluster with the `FARGATE_SPOT` capacity provider, Fargate service (0.25 vCPU / 0.5 GB, 1 task, max 2), Cloud Map namespace + service, VPC Link, HTTP API + route + stage throttling, log group, alarms |
-| Async | SQS + DLQ, exports bucket, the 3 Lambdas, EventBridge schedule, SNS topic |
-| Web | Frontend bucket, CloudFront (S3 + API Gateway origins) |
-| CiCd (deployed once by hand) | GitHub OIDC provider + deploy role restricted to this repo's `main` branch |
+| Network | VPC 10.20.0.0/16 (2 AZ, public subnets only, no NAT), gateway endpoints for DynamoDB and S3 |
+| Data | DynamoDB table `fleet` + GSI1/GSI2, on-demand, PITR, Streams. *(Phase 3 adds the JWT signing-key secret.)* |
+| Api | Secret `fleet/origin-verify`; ECS cluster with the `FARGATE_SPOT` capacity provider; Fargate service (0.25 vCPU / 1 GB, 1 task, autoscaling to 2 at 70 % CPU, circuit breaker with rollback); Cloud Map namespace `fleet.internal` + SRV service `api`; VPC Link; HTTP API with route `ANY /api/{proxy+}` and stage throttling (20 rps, burst 50); log group (1 week) |
+| Async *(Phase 5)* | SQS + DLQ, exports bucket, the 3 Lambdas, EventBridge schedule, SNS topic |
+| Web | Private frontend bucket (OAC); CloudFront with a viewer-request function that sends non-file paths to `index.html`, `/api/*` → API Gateway with the `X-Origin-Verify` header; frontend upload + invalidation (`BucketDeployment`) |
+| CiCd (deployed once by hand) | GitHub OIDC provider + role `fleet-github-deploy`, assumable only from this repo's `main` branch and allowed only to assume the CDK bootstrap roles |
+
+Notes:
+- The backend image is a CDK Docker asset (`backend/Dockerfile`, linux/amd64), pushed to the bootstrap ECR repository, so there is no separate ECR stack. The image only copies the jar built by Gradle, so building it on an ARM Mac needs no emulation.
+- `cdk.json` runs `node infra/cdk-app.mjs`, which calls the Gradle wrapper (`:infra:run`). That task builds the backend jar and the frontend first, so `cdk synth` / `cdk deploy` always package current code.
+- The origin secret reaches CloudFront as a CloudFormation dynamic reference (`{{resolve:secretsmanager:…}}`), so it never appears in a template. The Spring filter `OriginVerifyFilter` rejects `/api/**` requests without it, so the API Gateway URL is useless on its own.
+- `-c capacity=FARGATE` switches the service to on-demand Fargate (for example on presentation day, to avoid a Spot interruption).
 
 Rough cost while running: **≈ $8–12/month** plus VAT — Fargate Spot ≈ $3, the task's public IPv4 address ≈ $3.60, Cloud Map ≈ $0.60, API Gateway, DynamoDB, S3, CloudFront, Lambda, SQS, SNS, ECR and logs ≈ $1–4 together, Secrets Manager ≈ $0.40. Running until end of January: **≈ $12–18** in total.
 All resources use `RemovalPolicy.DESTROY` (PoC), so nothing is left behind.
-An AWS Budgets alert is set up first. `cdk destroy` removes everything when it is not needed.
+An AWS Budgets alert is set up first. `cdk destroy --all` removes everything when it is not needed.
 
 ## 8. CI/CD (GitHub Actions)
 
-- `ci.yml` — on pull requests: frontend lint/test/build, `./gradlew build` (unit + Testcontainers tests), `cdk synth`.
-- `deploy.yml` — on push to `main` only:
-  1. Assume the deploy role with OIDC (no stored AWS keys).
-  2. Build the backend image and push it to ECR, tagged with the commit SHA.
-  3. `cdk deploy --all -c imageTag=<sha>` (ECS rolling deploy with circuit breaker and rollback).
-  4. Build the frontend, `aws s3 sync`, CloudFront invalidation.
-- `ci.yml` also runs on pushes to `dev`, so `dev` is always green before it is merged into `main`.
+- `ci.yml` — on pull requests to `dev`/`main` and pushes to `dev`: frontend lint + build, `./gradlew build` (backend unit + Testcontainers tests, infra template tests).
+- `deploy.yml` — on push to `main` (and manually):
+  1. `npm ci` (frontend) and `./gradlew build`.
+  2. Assume `fleet-github-deploy` with OIDC (no stored AWS keys).
+  3. `cdk deploy --all --require-approval never`: CDK builds and pushes the image, updates the stacks (ECS rolling deploy with circuit breaker and rollback), uploads the frontend and invalidates CloudFront.
+  4. Writes the app URL to the job summary.
+- One-time setup: deploy `Fleet-CiCd` from a laptop, then set the repository **variable** `AWS_DEPLOY_ROLE_ARN` to its `DeployRoleArn` output. Do not add a GitHub `environment:` to the job: it changes the OIDC subject and the role would refuse it.
 
 ## 9. Phases
 
@@ -191,7 +197,7 @@ An AWS Budgets alert is set up first. `cdk destroy` removes everything when it i
 
 ## 10. Local prerequisites
 
-JDK 21, a Docker-compatible engine (Rancher Desktop with the **dockerd (moby)** engine, Docker Desktop or Colima), AWS CLI v2, AWS CDK CLI (`npm i -g aws-cdk`), Node 20+. Gradle is used through the wrapper.
+JDK 21, a Docker-compatible engine (Rancher Desktop with the **dockerd (moby)** engine, Docker Desktop or Colima), AWS CLI v2, AWS CDK CLI (`npm i -g aws-cdk`, or `npx aws-cdk@2.1152.0`), Node 20+. Gradle is used through the wrapper.
 
 ## 11. Working on macOS and Windows
 

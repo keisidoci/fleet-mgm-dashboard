@@ -1,0 +1,60 @@
+name: Deploy
+
+# A push to main (a merged dev → main PR) builds, tests and deploys every stack.
+# AWS access is through GitHub OIDC: no AWS keys are stored in GitHub.
+# One-time setup: deploy Fleet-CiCd from a laptop, then set the repository variable
+# AWS_DEPLOY_ROLE_ARN to its DeployRoleArn output (see docs/ARCHITECTURE.md §8).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Never run two deploys at once, and never cancel one halfway through a CloudFormation update.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  AWS_REGION: eu-central-1
+  CDK_CLI_VERSION: 2.1152.0
+
+jobs:
+  deploy:
+    name: Build, test, deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v6
+
+      - run: npm ci
+        working-directory: frontend
+      - run: ./gradlew build
+
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      # The CDK app (infra/cdk-app.mjs) builds the backend jar and the frontend before synthesizing.
+      - name: cdk deploy
+        run: npx --yes aws-cdk@${CDK_CLI_VERSION} deploy --all --require-approval never --progress events
+
+      - name: App URL
+        run: |
+          url=$(aws cloudformation describe-stacks --stack-name Fleet-Web \
+            --query "Stacks[0].Outputs[?OutputKey=='AppUrl'].OutputValue" --output text)
+          echo "Deployed: $url" >> "$GITHUB_STEP_SUMMARY"
